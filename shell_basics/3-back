@@ -1,2 +1,2 @@
 #!/bin/bash
-cp 3-back /tmp/ ; cd /var/ ; cd /tmp/
+cd -
