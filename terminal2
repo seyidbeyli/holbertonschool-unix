@@ -1,0 +1,172 @@
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# cd /root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# pwd
+/root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la
+total 48
+drwx------. 1 root root 4096 Dec 22 11:54 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-------. 1 root root   13 Dec 22 11:54 .bash_history
+-rw-r--r--. 1 root root 3141 Jul 27 21:13 .bashrc
+drwxr-xr-x. 3 root root 4096 Jul 27 21:13 .cache
+drwx------. 4 root root 4096 Dec 22 11:53 .openvscode-server
+-rw-r--r--. 1 root root  161 Jul  9  2019 .profile
+drwxr-xr-x. 2 root root 4096 Jul 27 21:13 empty_directory
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 not_here
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 ready_to_be_removed
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# touch hex
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la
+total 48
+drwx------. 1 root root 4096 Dec 22 11:56 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-------. 1 root root   30 Dec 22 11:56 .bash_history
+-rw-r--r--. 1 root root 3141 Jul 27 21:13 .bashrc
+drwxr-xr-x. 3 root root 4096 Jul 27 21:13 .cache
+drwx------. 4 root root 4096 Dec 22 11:53 .openvscode-server
+-rw-r--r--. 1 root root  161 Jul  9  2019 .profile
+drwxr-xr-x. 2 root root 4096 Jul 27 21:13 empty_directory
+-rw-r--r--. 1 root root    0 Dec 22 11:56 hex
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 not_here
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 ready_to_be_removed
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# cp hex /tmp
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# pwd
+/root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la
+total 48
+drwx------. 1 root root 4096 Dec 22 11:56 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-------. 1 root root   53 Dec 22 11:56 .bash_history
+-rw-r--r--. 1 root root 3141 Jul 27 21:13 .bashrc
+drwxr-xr-x. 3 root root 4096 Jul 27 21:13 .cache
+drwx------. 4 root root 4096 Dec 22 11:53 .openvscode-server
+-rw-r--r--. 1 root root  161 Jul  9  2019 .profile
+drwxr-xr-x. 2 root root 4096 Jul 27 21:13 empty_directory
+-rw-r--r--. 1 root root    0 Dec 22 11:56 hex
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 not_here
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 ready_to_be_removed
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# cd /root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# touch old_hex
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# mv old_hex new_hex
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# pwd
+/root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la
+total 52
+drwx------. 1 root root 4096 Dec 22 12:02 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-------. 1 root root  106 Dec 22 12:02 .bash_history
+-rw-r--r--. 1 root root 3141 Jul 27 21:13 .bashrc
+drwxr-xr-x. 1 root root 4096 Dec 22 12:00 .cache
+drwx------. 4 root root 4096 Dec 22 11:53 .openvscode-server
+-rw-r--r--. 1 root root  161 Jul  9  2019 .profile
+drwxr-xr-x. 2 root root 4096 Jul 27 21:13 empty_directory
+-rw-r--r--. 1 root root    0 Dec 22 11:56 hex
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Dec 22 12:01 new_hex
+-rw-r--r--. 1 root root    0 Jul 27 21:13 not_here
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 ready_to_be_removed
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# cd /tmp
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:/tmp# pwd'
+> pwd
+> ^C
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:/tmp# pwd
+/tmp
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:/tmp# cd /root  
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# touch not_here
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# mv not_here  /tmp/right_hex
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# pwd
+/root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la
+total 52
+drwx------. 1 root root 4096 Dec 22 12:08 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-------. 1 root root  190 Dec 22 12:08 .bash_history
+-rw-r--r--. 1 root root 3141 Jul 27 21:13 .bashrc
+drwxr-xr-x. 1 root root 4096 Dec 22 12:00 .cache
+drwx------. 4 root root 4096 Dec 22 11:53 .openvscode-server
+-rw-r--r--. 1 root root  161 Jul  9  2019 .profile
+drwxr-xr-x. 2 root root 4096 Jul 27 21:13 empty_directory
+-rw-r--r--. 1 root root    0 Dec 22 11:56 hex
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Dec 22 12:01 new_hex
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root    0 Jul 27 21:13 ready_to_be_removed
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la tmp
+ls: cannot access 'tmp': No such file or directory
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la /tmp
+total 20
+drwxrwxrwt. 1 root root 4096 Dec 22 12:08 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-r--r--. 1 root root    0 Dec 22 11:56 hex
+-rw-r--r--. 1 root root    0 Dec 22 12:07 right_hex
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# cd /root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# rm ready_to_be_removed
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# pwd
+/root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la
+total 52
+drwx------. 1 root root 4096 Dec 22 12:10 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-------. 1 root root  256 Dec 22 12:10 .bash_history
+-rw-r--r--. 1 root root 3141 Jul 27 21:13 .bashrc
+drwxr-xr-x. 1 root root 4096 Dec 22 12:00 .cache
+drwx------. 4 root root 4096 Dec 22 11:53 .openvscode-server
+-rw-r--r--. 1 root root  161 Jul  9  2019 .profile
+drwxr-xr-x. 2 root root 4096 Jul 27 21:13 empty_directory
+-rw-r--r--. 1 root root    0 Dec 22 11:56 hex
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Dec 22 12:01 new_hex
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# cd /rot
+bash: cd: /rot: No such file or directory
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# cd /root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# mkdir hex_is_amazing
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# pwd
+/root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la
+total 56
+drwx------. 1 root root 4096 Dec 22 12:11 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-------. 1 root root  305 Dec 22 12:11 .bash_history
+-rw-r--r--. 1 root root 3141 Jul 27 21:13 .bashrc
+drwxr-xr-x. 1 root root 4096 Dec 22 12:00 .cache
+drwx------. 4 root root 4096 Dec 22 11:53 .openvscode-server
+-rw-r--r--. 1 root root  161 Jul  9  2019 .profile
+drwxr-xr-x. 2 root root 4096 Jul 27 21:13 empty_directory
+-rw-r--r--. 1 root root    0 Dec 22 11:56 hex
+drwxr-xr-x. 2 root root 4096 Dec 22 12:11 hex_is_amazing
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Dec 22 12:01 new_hex
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# cd /root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# rmdir empty_directory
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# pwd
+/root
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# ls -la
+total 52
+drwx------. 1 root root 4096 Dec 22 12:12 .
+drwxr-xr-x. 1 root root 4096 Dec 22 11:53 ..
+-rw-------. 1 root root  347 Dec 22 12:12 .bash_history
+-rw-r--r--. 1 root root 3141 Jul 27 21:13 .bashrc
+drwxr-xr-x. 1 root root 4096 Dec 22 12:00 .cache
+drwx------. 4 root root 4096 Dec 22 11:53 .openvscode-server
+-rw-r--r--. 1 root root  161 Jul  9  2019 .profile
+-rw-r--r--. 1 root root    0 Dec 22 11:56 hex
+drwxr-xr-x. 2 root root 4096 Dec 22 12:11 hex_is_amazing
+drwxr-xr-x. 1 root root 4096 Jul 27 21:13 my_school
+-rw-r--r--. 1 root root    0 Dec 22 12:01 new_hex
+-rw-r--r--. 1 root root    0 Jul 27 21:13 old_school
+-rw-r--r--. 1 root root   13 Jul 27 21:13 school
+root@c63ad00a88f042689a46f5f3bbfe8f7c-2377118072:~# 
